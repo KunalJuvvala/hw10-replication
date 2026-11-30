@@ -1,0 +1,56 @@
+services:
+  node1:
+    pull_policy: never
+    image: kv-replication:latest
+    ports: ["8081:8080"]
+    environment:
+      MODE: leaderless
+      ROLE: follower
+      SELF: http://node1:8080
+      NODES: http://node1:8080,http://node2:8080,http://node3:8080,http://node4:8080,http://node5:8080
+      W: "5"
+      R: "1"
+  node2:
+    pull_policy: never
+    image: kv-replication:latest
+    ports: ["8082:8080"]
+    environment:
+      MODE: leaderless
+      ROLE: follower
+      SELF: http://node2:8080
+      NODES: http://node1:8080,http://node2:8080,http://node3:8080,http://node4:8080,http://node5:8080
+      W: "5"
+      R: "1"
+  node3:
+    pull_policy: never
+    image: kv-replication:latest
+    ports: ["8083:8080"]
+    environment:
+      MODE: leaderless
+      ROLE: follower
+      SELF: http://node3:8080
+      NODES: http://node1:8080,http://node2:8080,http://node3:8080,http://node4:8080,http://node5:8080
+      W: "5"
+      R: "1"
+  node4:
+    pull_policy: never
+    image: kv-replication:latest
+    ports: ["8084:8080"]
+    environment:
+      MODE: leaderless
+      ROLE: follower
+      SELF: http://node4:8080
+      NODES: http://node1:8080,http://node2:8080,http://node3:8080,http://node4:8080,http://node5:8080
+      W: "5"
+      R: "1"
+  node5:
+    pull_policy: never
+    image: kv-replication:latest
+    ports: ["8085:8080"]
+    environment:
+      MODE: leaderless
+      ROLE: follower
+      SELF: http://node5:8080
+      NODES: http://node1:8080,http://node2:8080,http://node3:8080,http://node4:8080,http://node5:8080
+      W: "5"
+      R: "1"
