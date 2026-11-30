@@ -1,3 +1,6 @@
 bin/
 .DS_Store
 INTERVIEW_NOTES.md
+.terraform/
+*.tfstate*
+.terraform.lock.hcl

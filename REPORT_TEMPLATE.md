@@ -1,8 +1,7 @@
 # HW10 Report: Replicated Key-Value Store
 
-Name: Kunal Juvvala · Repo: <GitHub URL>
+Name: Kunal Juvvala · Repo: https://github.com/KunalJuvvala/hw10-replication.git
 
-> How to use this template: replace every `<...>` with your own numbers from
 > `plots/summary.csv`, paste the PNGs from `plots/`, and rewrite the prose in your
 > own words. The "Predicted" lines come from the delays in the code; keep them only
 > if your measurements agree, and explain any difference.
